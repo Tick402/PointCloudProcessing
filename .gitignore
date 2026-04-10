@@ -1,0 +1,13 @@
+.pixi/
+build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+Makefile
+*.a
+*.o
+*.out
+*.so
+tree_metrics_demo
+build-debug/

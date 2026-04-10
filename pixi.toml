@@ -1,0 +1,22 @@
+[workspace]
+name = "tree-metrics-extractor"
+version = "0.1.0"
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+[dependencies]
+cmake = "*"
+ninja = "*"
+pkg-config = "*"
+eigen = ">=3.4.0,<6"
+pcl = ">=1.12"
+libpdal = ">=2.10"
+
+[tasks]
+configure = "cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release"
+configure-debug = "cmake -S . -B build-debug -G Ninja -DCMAKE_BUILD_TYPE=Debug"
+build = "cmake --build build"
+build-debug = "cmake --build build-debug"
+run = "./build/tree_metrics_demo"
+run-debug = "./build-debug/tree_metrics_demo"
+debug = "gdb ./build-debug/tree_metrics_demo"
