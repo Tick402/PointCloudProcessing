@@ -1,5 +1,7 @@
 .pixi/
+.tmp/
 build/
+build-win*/
 CMakeCache.txt
 CMakeFiles/
 cmake_install.cmake
@@ -11,3 +13,5 @@ Makefile
 *.so
 tree_metrics_demo
 build-debug/
+dist-win/
+package-win/
